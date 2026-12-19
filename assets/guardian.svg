@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 216" width="900" height="216" role="img" aria-labelledby="title desc">
+  <title id="title">Project Guardian Foundation</title>
+  <desc id="desc">A teal shield holds a small figure in two sheltering arms beneath a guiding star.</desc>
+  <rect width="900" height="216" rx="18" fill="#092239"/>
+  <g fill="none" stroke="#165065" stroke-width="1.5">
+    <circle cx="95" cy="112" r="152"/><circle cx="95" cy="112" r="179"/>
+    <circle cx="867" cy="9" r="116"/><circle cx="867" cy="9" r="143"/>
+    <path d="M0 173Q96 201 238 0M681 216Q784 169 900 167"/>
+  </g>
+  <g fill="#4adccc"><circle cx="223" cy="30" r="4"/><circle cx="752" cy="25" r="4"/><circle cx="820" cy="176" r="4"/></g>
+  <g transform="translate(137 33)">
+    <path d="M64 1Q95 20 125 23V67Q122 120 64 149Q6 120 3 67V23Q33 20 64 1Z" fill="#0e3c52" stroke="#58e3cd" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M64 20L67 30L77 33L67 36L64 46L61 36L51 33L61 30Z" fill="#a2f9e8"/>
+    <circle cx="64" cy="64" r="12" fill="white"/>
+    <path d="M20 54Q40 85 64 85T108 54Q108 90 64 111Q20 90 20 54" fill="#fff"/>
+    <path d="M24 86Q64 119 104 86Q90 115 64 130Q38 115 24 86" fill="#58e3cd"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-weight="700">
+    <text x="296" y="107" font-size="46" fill="#fff">PROJECT GUARDIAN</text>
+    <text x="301" y="151" font-size="22" letter-spacing="12" fill="#74efda">FOUNDATION</text>
+  </g>
+</svg>

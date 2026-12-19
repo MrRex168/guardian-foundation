@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" width="800" height="700" role="img" aria-labelledby="title desc">
+  <title id="title">How an institution builds on Guardian</title>
+  <desc id="desc">Seven humanitarian pillars guide the adopter. Security and governance surround its application, the public interfaces, offline analysis, reviewed learning and local state. Humans control approvals. Manual Horizon research informs human review. Live models and external effects are outside the verified boundary.</desc>
+  <rect width="800" height="700" rx="16" fill="#092239"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#fff">
+    <text x="400" y="43" font-weight="bold">Seven mission pillars guide the application</text>
+    <rect x="23" y="72" width="754" height="511" rx="18" stroke="#62dfc9" stroke-width="3" fill="#0c3047"/>
+    <text x="400" y="111" fill="#80f3dc" font-weight="bold" font-size="26">Independent Security &amp; Governance</text>
+    <text x="400" y="143">Default denial · Human oversight and approval</text>
+    <rect x="50" y="166" width="700" height="60" rx="9" fill="#fff"/>
+    <text x="400" y="204" fill="#092239" font-size="24" font-weight="bold">Independent adopter application</text>
+    <path d="M400 226V243M400 297V312M223 325V312H577V325M223 416V438M577 416V438" fill="none" stroke="#62dfc9" stroke-width="3"/>
+    <rect x="50" y="243" width="700" height="54" rx="9" fill="#baf4e7"/>
+    <text x="400" y="278" fill="#092239">Public extension interfaces · Offline synthetic profile</text>
+    <g fill="#fff">
+      <rect x="50" y="325" width="340" height="91" rx="9"/><rect x="410" y="325" width="340" height="91" rx="9"/>
+    </g>
+    <g fill="#092239">
+      <text x="220" y="361" font-weight="bold">Multi-Agent Infrastructure</text>
+      <text x="220" y="393">Bounded analysis</text>
+      <text x="580" y="361" font-weight="bold">Adaptive Learning</text>
+      <text x="580" y="393">Reviewed knowledge</text>
+    </g>
+    <rect x="50" y="438" width="700" height="72" rx="9" fill="#baf4e7"/>
+    <text x="400" y="468" fill="#092239" font-weight="bold">Institution-controlled infrastructure</text>
+    <text x="400" y="495" fill="#092239">Local records · Independent custody · Receipts</text>
+    <text x="400" y="555">Guardian Horizon · Manual research for human review</text>
+    <text x="400" y="633" fill="#80f3dc" font-weight="bold">Outside the verified scope</text>
+    <text x="400" y="668">Live models · Operational data · External actions</text>
+  </g>
+</svg>

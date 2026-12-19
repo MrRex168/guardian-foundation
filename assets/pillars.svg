@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Seven pillars. One mission.</title>
+  <desc id="desc">Prevention, Protection, Detection, Intelligence, Investigation, Disruption and Recovery all serve child safety. They have equal standing and do not form an execution sequence.</desc>
+  <rect width="800" height="320" rx="16" fill="#edf7f6"/>
+  <g fill="none" stroke="#26847e" stroke-width="2.5">
+    <path d="M110 68V109H690V68M303 68V109M497 68V109M400 109V212M182 253V212H618V253M400 212V253"/>
+  </g>
+  <g fill="#092239" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <text x="110" y="54">Prevention</text><text x="303" y="54">Protection</text>
+    <text x="497" y="54">Detection</text><text x="690" y="54">Intelligence</text>
+    <text x="182" y="286">Investigation</text><text x="400" y="286">Disruption</text><text x="618" y="286">Recovery</text>
+    <rect x="218" y="128" width="364" height="64" rx="32"/>
+    <text x="400" y="169" fill="#fff" font-size="26">Every child’s safety</text>
+  </g>
+  <g fill="#086b67">
+    <circle cx="110" cy="72" r="6"/><circle cx="303" cy="72" r="6"/><circle cx="497" cy="72" r="6"/><circle cx="690" cy="72" r="6"/>
+    <circle cx="182" cy="250" r="6"/><circle cx="400" cy="250" r="6"/><circle cx="618" cy="250" r="6"/>
+  </g>
+</svg>
